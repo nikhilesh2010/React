@@ -430,9 +430,4 @@ function App() {
 7. Use optimization hooks **carefully** - premature optimization is bad
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Custom Hooks](14-custom-hooks.md) | [Table of Contents](README.md) | [State Management Patterns →](16-state-management.md) |
-
+[← Previous: Custom Hooks](14-custom-hooks.md) | [Contents](README.md) | [Next: State Management Patterns →](16-state-management.md)

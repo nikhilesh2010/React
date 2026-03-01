@@ -422,9 +422,4 @@ Measure ↓ Identify Bottleneck ↓ Optimize ↓ Re-measure
 8. Consider **virtualization** for large lists
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← State Management Patterns](16-state-management.md) | [Table of Contents](README.md) | [Best Practices →](18-best-practices.md) |
-
+[← Previous: State Management Patterns](16-state-management.md) | [Contents](README.md) | [Next: Best Practices →](18-best-practices.md)

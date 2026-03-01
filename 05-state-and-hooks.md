@@ -359,9 +359,4 @@ function regularFunction() {
 - **useMemo & useCallback**: Performance optimization
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Props](04-props.md) | [Table of Contents](README.md) | [Virtual DOM & Rendering →](06-virtual-dom.md) |
-
+[← Previous: Props](04-props.md) | [Contents](README.md) | [Next: Virtual DOM & Rendering →](06-virtual-dom.md)

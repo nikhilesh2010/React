@@ -431,9 +431,4 @@ No array      → runs after EVERY render
 7. Avoid **infinite loops** with proper dependencies
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Forms & Input Handling](10-forms.md) | [Table of Contents](README.md) | [useContext Hook →](12-usecontext.md) |
-
+[← Previous: Forms & Input Handling](10-forms.md) | [Contents](README.md) | [Next: useContext Hook →](12-usecontext.md)

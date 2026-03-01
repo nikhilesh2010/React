@@ -295,9 +295,4 @@ Each box = **one component**
 7. Components are just **JavaScript functions**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← JSX Basics](02-jsx.md) | [Table of Contents](README.md) | [Props →](04-props.md) |
-
+[← Previous: JSX Basics](02-jsx.md) | [Contents](README.md) | [Next: Props →](04-props.md)

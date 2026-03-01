@@ -444,9 +444,4 @@ const ThemeContext = createContext({
 7. Use **custom providers** to encapsulate logic
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← useEffect Hook](11-useeffect.md) | [Table of Contents](README.md) | [useReducer Hook →](13-usereducer.md) |
-
+[← Previous: useEffect Hook](11-useeffect.md) | [Contents](README.md) | [Next: useReducer Hook →](13-usereducer.md)

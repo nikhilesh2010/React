@@ -503,9 +503,4 @@ function LoginPage() {
 7. Great for **sharing logic** across components
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← useReducer Hook](13-usereducer.md) | [Table of Contents](README.md) | [Other Important Hooks →](15-other-hooks.md) |
-
+[← Previous: useReducer Hook](13-usereducer.md) | [Contents](README.md) | [Next: Other Important Hooks →](15-other-hooks.md)

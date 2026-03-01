@@ -586,9 +586,4 @@ function UncontrolledInput() {
 7. **Provide clear error messages**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Lists & Keys](09-lists-and-keys.md) | [Table of Contents](README.md) | [useEffect Hook →](11-useeffect.md) |
-
+[← Previous: Lists & Keys](09-lists-and-keys.md) | [Contents](README.md) | [Next: useEffect Hook →](11-useeffect.md)

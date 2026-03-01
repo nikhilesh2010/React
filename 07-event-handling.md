@@ -424,9 +424,4 @@ function EventTypes() {
 | Multiple handlers with same name | Each needs unique name |
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Virtual DOM & Rendering](06-virtual-dom.md) | [Table of Contents](README.md) | [Conditional Rendering →](08-conditional-rendering.md) |
-
+[← Previous: Virtual DOM & Rendering](06-virtual-dom.md) | [Contents](README.md) | [Next: Conditional Rendering →](08-conditional-rendering.md)

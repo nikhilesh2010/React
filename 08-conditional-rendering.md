@@ -388,9 +388,4 @@ Should I render something?
 7. Keep conditionals **simple and readable**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Event Handling](07-event-handling.md) | [Table of Contents](README.md) | [Lists & Keys →](09-lists-and-keys.md) |
-
+[← Previous: Event Handling](07-event-handling.md) | [Contents](README.md) | [Next: Lists & Keys →](09-lists-and-keys.md)

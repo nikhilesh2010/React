@@ -370,9 +370,4 @@ function App() {
 | Component re-creates on each render | Move function outside or use `useCallback` |
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← State & Hooks](05-state-and-hooks.md) | [Table of Contents](README.md) | [Event Handling →](07-event-handling.md) |
-
+[← Previous: State & Hooks](05-state-and-hooks.md) | [Contents](README.md) | [Next: Event Handling →](07-event-handling.md)

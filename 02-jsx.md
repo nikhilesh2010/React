@@ -233,9 +233,4 @@ function Button({ type = 'button', disabled = false }) {
 6. JSX is **readable** and **maintainable**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← What is React?](01-introduction.md) | [Table of Contents](README.md) | [Components →](03-components.md) |
-
+[← Previous: What is React?](01-introduction.md) | [Contents](README.md) | [Next: Components →](03-components.md)

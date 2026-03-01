@@ -468,9 +468,4 @@ Do you need shared state?
 7. Consider **external libraries** for large apps
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Other Important Hooks](15-other-hooks.md) | [Table of Contents](README.md) | [Component Optimization →](17-optimization.md) |
-
+[← Previous: Other Important Hooks](15-other-hooks.md) | [Contents](README.md) | [Next: Component Optimization →](17-optimization.md)

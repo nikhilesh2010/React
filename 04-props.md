@@ -399,9 +399,4 @@ const products = [
 7. For callbacks, pass **functions as props**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Components](03-components.md) | [Table of Contents](README.md) | [State & Hooks →](05-state-and-hooks.md) |
-
+[← Previous: Components](03-components.md) | [Contents](README.md) | [Next: State & Hooks →](05-state-and-hooks.md)

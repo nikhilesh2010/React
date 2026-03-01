@@ -156,9 +156,4 @@ function Counter() {
 5. React is just the **view layer** of your app
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| — | [Table of Contents](README.md) | [JSX Basics →](02-jsx.md) |
-
+[Contents](README.md) | [Next: JSX Basics →](02-jsx.md)

@@ -491,9 +491,4 @@ const filtered = items.filter(item => {
 10. **Document** WHY, not WHAT
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Component Optimization](17-optimization.md) | [Table of Contents](README.md) | [Debugging & Tools →](19-debugging.md) |
-
+[← Previous: Component Optimization](17-optimization.md) | [Contents](README.md) | [Next: Debugging & Tools →](19-debugging.md)

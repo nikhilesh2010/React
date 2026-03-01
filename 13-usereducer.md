@@ -475,9 +475,4 @@ function reducer(state, action) {
 7. Good for related state values
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← useContext Hook](12-usecontext.md) | [Table of Contents](README.md) | [Custom Hooks →](14-custom-hooks.md) |
-
+[← Previous: useContext Hook](12-usecontext.md) | [Contents](README.md) | [Next: Custom Hooks →](14-custom-hooks.md)

@@ -437,9 +437,4 @@ function SearchableList() {
 7. Keys improve **performance** and prevent **bugs**
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Conditional Rendering](08-conditional-rendering.md) | [Table of Contents](README.md) | [Forms & Input Handling →](10-forms.md) |
-
+[← Previous: Conditional Rendering](08-conditional-rendering.md) | [Contents](README.md) | [Next: Forms & Input Handling →](10-forms.md)

@@ -502,9 +502,4 @@ Happy coding! 🚀
 
 ---
 
-## 📖 Navigation
-
-| ← Previous | Contents | Next → |
-|-----------|----------|--------|
-| [← Best Practices](18-best-practices.md) | [Table of Contents](README.md) | — |
-
+[← Previous: Best Practices](18-best-practices.md) | [Contents](README.md)
